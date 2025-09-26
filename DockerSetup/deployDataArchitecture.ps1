@@ -1,8 +1,8 @@
-# Set network name
+	# Set network name
 $network = "datacomponents"
 $pysparkjupyter_name="sparkjupyter"
 $postgres_name="postgres"
-$project_root = "C:/DevProjects/Databricks/"
+$project_root = "D:\MyFolder\iskool\DP\FS_02_asel-mark"
 
 # Check if the network exists
 $networkExists = docker network ls --format "{{.Name}}" | Select-String -Pattern "^$network$"
