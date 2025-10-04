@@ -29,3 +29,8 @@
 | treasure_id      | treasure.id                                                        | 1        |
 | duration         | treasure_log.session_start, treasure_log.log_time                  | 1        |
 | creation_date    | treasure_log.log_time                                              | 1        |
+
+## Extra analyse vragen S1
+
+
+## Extra analyse vragen S2
