@@ -13,13 +13,13 @@
 | month            | treasure_log.log_time                                              | 1        |
 | year             | treasure_log.log_time                                              | 1        |
 | quarter          | treasure_log.log_time                                              | 1        |
-| stage_amount     | treasure_stages.stages_id                                          | 1        |
+| stage_amount     | treasure.id -> treasure_stages.treasure_id -> COUNT(stages_id)     | 1        |
 | difficulty       | treasure.difficulty                                                | 1        |
 | terrain          | treasure.terrain                                                   | 1        |
 | first_name       | user_table.first_name                                              | 2        |
 | last_name        | user_table.last_name                                               | 2        |
 | street           | user_table.street                                                  | 2        |
-| country          | city.city_id -> city.country_code -> country.code                  | 2        |
+| country          | user_table.city_city_id -> city.city_id -> city.country_code       | 2        |
 | dedicator        | treasure.owner_id                                                  | 2        |
 | user_id          | user_table.id                                                      | 2        |
 | experience_level | treasure_log.hunter_id                                             | 2        |
