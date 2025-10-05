@@ -22,7 +22,7 @@
 | country          | user_table.city_city_id -> city.city_id -> city.country_code       | 2        |
 | dedicator        | treasure.owner_id                                                  | 2        |
 | user_id          | user_table.id                                                      | 2        |
-| experience_level | treasure_log.hunter_id                                             | 2        |
+| experience_level | treasure_log.hunter_id -> COUNT(hunter_id)                         | 2        |
 | eff_date         |                                                                    | 2        |
 | end_date         |                                                                    | 2        |
 | cur_flag         |                                                                    | 2        |
@@ -31,6 +31,5 @@
 | creation_date    | treasure_log.log_time                                              | 1        |
 
 ## Extra analyse vragen S1
-
 
 ## Extra analyse vragen S2
