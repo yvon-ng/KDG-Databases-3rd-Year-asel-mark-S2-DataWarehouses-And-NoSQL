@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project version="4">
-  <component name="DataSourcePerFileMappings">
-    <file url="file://$PROJECT_DIR$/02_0_TASK_2_sparkSQL.ipynb" value="9f352bc4-2674-4335-a695-3a477c68b2f3" />
-    <file url="file://$PROJECT_DIR$/03_0_TASK_3_DeltaTable.ipynb" value="9f352bc4-2674-4335-a695-3a477c68b2f3" />
-  </component>
-</project>
