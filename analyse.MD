@@ -33,3 +33,7 @@
 ## Extra analyse vragen S1
 
 ## Extra analyse vragen S2
+
+## vragen
+wat is woonplaats?
+moet je gwn zelf een paar record aanpassen om scd2 te laten zien?
