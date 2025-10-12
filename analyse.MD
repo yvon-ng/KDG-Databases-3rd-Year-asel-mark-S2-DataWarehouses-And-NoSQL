@@ -1,6 +1,6 @@
 ## ERD
 
-![ERD](Stermodel.png)
+![ERD](stermodel.png)
 
 ## Bronanalyse
 
