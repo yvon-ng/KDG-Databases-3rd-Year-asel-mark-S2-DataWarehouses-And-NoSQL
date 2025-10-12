@@ -1,0 +1,16 @@
+{
+  "zipCode": 28036,
+  "coord": {
+    "lon": -80.794,
+    "lat": 35.4858
+  },
+  "weather": [
+    {
+      "id": 500,
+      "main": "Rain",
+      "description": "light rain",
+      "icon": "10n"
+    }
+  ],
+  "base": "stations",
+

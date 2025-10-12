@@ -1,0 +1,47 @@
+{
+  "zipCode": 8511,
+  "coord": {
+    "lon": 90.06,
+    "lat": 22.6256
+  },
+  "weather": [
+    {
+      "id": 741,
+      "main": "Fog",
+      "description": "fog",
+      "icon": "50n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 298.5,
+    "feels_like": 299.0,
+    "temp_min": 297.5,
+    "temp_max": 299.5,
+    "pressure": 1008,
+    "humidity": 80,
+    "sea_level": 1008,
+    "grnd_level": 995
+  },
+  "visibility": 2000,
+  "wind": {
+    "speed": 0.8,
+    "deg": 90,
+    "gust": 1.0
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1749998400,
+  "sys": {
+    "type": 2,
+    "id": 2075663,
+    "country": "BD",
+    "sunrise": 1749945600,
+    "sunset": 1749988800
+  },
+  "timezone": 21600,
+  "id": 3163860,
+  "name": "Keundia",
+  "cod": 200
+}

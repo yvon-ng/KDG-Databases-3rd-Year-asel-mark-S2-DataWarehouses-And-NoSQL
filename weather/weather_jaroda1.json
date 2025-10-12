@@ -1,0 +1,47 @@
+{
+  "zipCode": 251003,
+  "coord": {
+    "lon": 78.0042,
+    "lat": 28.8935
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 298.0,
+    "feels_like": 298.5,
+    "temp_min": 297.0,
+    "temp_max": 299.0,
+    "pressure": 1015,
+    "humidity": 55,
+    "sea_level": 1015,
+    "grnd_level": 1002
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 1.2,
+    "deg": 90,
+    "gust": 2.5
+  },
+  "clouds": {
+    "all": 0
+  },
+  "dt": 1749964800,
+  "sys": {
+    "type": 2,
+    "id": 2075663,
+    "country": "IN",
+    "sunrise": 1749945600,
+    "sunset": 1749988800
+  },
+  "timezone": 19800,
+  "id": 3163866,
+  "name": "Jaroda",
+  "cod": 200
+}

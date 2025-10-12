@@ -1,0 +1,47 @@
+{
+  "zipCode": "789-0172",
+  "coord": {
+    "lon": 133.7833,
+    "lat": 33.6
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 298.5,
+    "feels_like": 298.8,
+    "temp_min": 297.5,
+    "temp_max": 299.5,
+    "pressure": 1015,
+    "humidity": 60,
+    "sea_level": 1015,
+    "grnd_level": 1002
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 1.2,
+    "deg": 90,
+    "gust": 2.5
+  },
+  "clouds": {
+    "all": 0
+  },
+  "dt": 1749964800,
+  "sys": {
+    "type": 2,
+    "id": 2075663,
+    "country": "JP",
+    "sunrise": 1749945600,
+    "sunset": 1749988800
+  },
+  "timezone": 32400,
+  "id": 3163863,
+  "name": "Kawai",
+  "cod": 200
+}

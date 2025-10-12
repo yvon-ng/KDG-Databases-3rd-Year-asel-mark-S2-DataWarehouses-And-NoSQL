@@ -1,0 +1,47 @@
+{
+  "zipCode": 28036,
+  "coord": {
+    "lon": -80.794,
+    "lat": 35.4858
+  },
+  "weather": [
+    {
+      "id": 801,
+      "main": "Clouds",
+      "description": "few clouds",
+      "icon": "02d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 299.0,
+    "feels_like": 299.5,
+    "temp_min": 298.0,
+    "temp_max": 300.0,
+    "pressure": 1013,
+    "humidity": 55,
+    "sea_level": 1013,
+    "grnd_level": 1000
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 1.5,
+    "deg": 190,
+    "gust": 3.0
+  },
+  "clouds": {
+    "all": 20
+  },
+  "dt": 1749986400,
+  "sys": {
+    "type": 2,
+    "id": 2075663,
+    "country": "US",
+    "sunrise": 1749945600,
+    "sunset": 1749988800
+  },
+  "timezone": -14400,
+  "id": 3163868,
+  "name": "Davidson",
+  "cod": 200
+}
