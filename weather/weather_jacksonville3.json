@@ -1,0 +1,47 @@
+{
+  "zipCode": 31544,
+  "coord": {
+    "lon": -82.975,
+    "lat": 31.8481
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 293.50,
+    "feels_like": 293.80,
+    "temp_min": 292.50,
+    "temp_max": 294.80,
+    "pressure": 1010,
+    "humidity": 60,
+    "sea_level": 1010,
+    "grnd_level": 930
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 0.8,
+    "deg": 340,
+    "gust": 1.2
+  },
+  "clouds": {
+    "all": 0
+  },
+  "dt": 1749998400,
+  "sys": {
+    "type": 2,
+    "id": 2075663,
+    "country": "US",
+    "sunrise": 1749945600,
+    "sunset": 1749988800
+  },
+  "timezone": 7200,
+  "id": 3163858,
+  "name": "Jacksonville",
+  "cod": 200
+}

@@ -1,0 +1,50 @@
+{
+  "zipCode": "2680-477",
+  "coord": {
+    "lon": -9.1281,
+    "lat": 38.8036
+  },
+  "weather": [
+    {
+      "id": 500,
+      "main": "Rain",
+      "description": "light rain",
+      "icon": "10d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 293.0,
+    "feels_like": 293.5,
+    "temp_min": 292.0,
+    "temp_max": 294.0,
+    "pressure": 1012,
+    "humidity": 75,
+    "sea_level": 1012,
+    "grnd_level": 999
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 1.2,
+    "deg": 180,
+    "gust": 2.5
+  },
+  "clouds": {
+    "all": 90
+  },
+  "rain": {
+    "1h": 2.0
+  },
+  "dt": 1749964800,
+  "sys": {
+    "type": 2,
+    "id": 2075663,
+    "country": "PT",
+    "sunrise": 1749945600,
+    "sunset": 1749988800
+  },
+  "timezone": 3600,
+  "id": 3163865,
+  "name": "Camarate",
+  "cod": 200
+}

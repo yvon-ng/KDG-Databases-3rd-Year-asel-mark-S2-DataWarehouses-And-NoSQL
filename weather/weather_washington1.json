@@ -1,0 +1,47 @@
+{
+  "zipCode": 20218,
+  "coord": {
+    "lon": -77.0146,
+    "lat": 38.8933
+  },
+  "weather": [
+    {
+      "id": 801,
+      "main": "Clouds",
+      "description": "few clouds",
+      "icon": "02d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 295.5,
+    "feels_like": 296.0,
+    "temp_min": 294.5,
+    "temp_max": 296.5,
+    "pressure": 1015,
+    "humidity": 60,
+    "sea_level": 1015,
+    "grnd_level": 1002
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 1.0,
+    "deg": 180,
+    "gust": 2.0
+  },
+  "clouds": {
+    "all": 20
+  },
+  "dt": 1749964800,
+  "sys": {
+    "type": 2,
+    "id": 2075663,
+    "country": "US",
+    "sunrise": 1749945600,
+    "sunset": 1749988800
+  },
+  "timezone": -14400,
+  "id": 3163862,
+  "name": "Washington",
+  "cod": 200
+}

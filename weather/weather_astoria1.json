@@ -1,0 +1,50 @@
+{
+  "zipCode": 57213,
+  "coord": {
+    "lon": -96.5416,
+    "lat": 44.5735
+  },
+  "weather": [
+    {
+      "id": 501,
+      "main": "Rain",
+      "description": "moderate rain",
+      "icon": "10d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 295.20,
+    "feels_like": 295.50,
+    "temp_min": 294.00,
+    "temp_max": 296.50,
+    "pressure": 1012,
+    "humidity": 70,
+    "sea_level": 1012,
+    "grnd_level": 930
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 1.0,
+    "deg": 350,
+    "gust": 2.1
+  },
+  "rain": {
+    "1h": 3.5
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1749964800,
+  "sys": {
+    "type": 2,
+    "id": 2075663,
+    "country": "US",
+    "sunrise": 1749945600,
+    "sunset": 1749988800
+  },
+  "timezone": -21600,
+  "id": 3163859,
+  "name": "Astoria",
+  "cod": 200
+}
