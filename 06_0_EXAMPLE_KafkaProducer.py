@@ -5,7 +5,7 @@ import datetime
 
 from kafka import KafkaProducer
 
-broker_address = "kafka1:9092"
+broker_address = "localhost:9092"
 topic = "demo"
 
 
