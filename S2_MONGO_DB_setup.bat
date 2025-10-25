@@ -39,13 +39,7 @@ start "Mongos Router" mongos --configdb configReplSet/localhost:27019 --port 270
 timeout /t 30
 
 :: Connect to Mongos and Add Shards
-mongosh --port 27017 --eval "sh.addShard('shard1ReplSet/localhost:27101,localhost:27102'); sh.addShard('shard2ReplSet/localhost:27201,localhost:27202'); sh.addShard('shard3ReplSet/localhost:27301,localhost:27302'); sh.enableSharding('CatchEm'); sh.shardCollection('CatchEm.Treasures', {id: 1})"
-
-:: Import JSON Files (--jsonArray)
-echo Importing JSON files...
-for %%f in (D:\MyFolder\iskool\DP\FS_02_asel-mark\output\dimTreasure\part-*.json) do (
-    mongoimport --host localhost --port 27017 --db CatchEm --collection Treasures --file "%%f"
-)
+mongosh --port 27017 --eval "sh.addShard('shard1ReplSet/localhost:27101,localhost:27102'); sh.addShard('shard2ReplSet/localhost:27201,localhost:27202'); sh.addShard('shard3ReplSet/localhost:27301,localhost:27302'); sh.enableSharding('CatchEm'); sh.shardCollection('CatchEm.Treasures', {'city.city_id': 1, 'id': 1})"
 
 echo ==================================================
 echo MongoDB 3-Shard Cluster Setup And Import Complete
@@ -90,3 +84,4 @@ taskkill /FI "WINDOWTITLE eq Mongos Router*" /F >nul 2>&1
 echo All MongoDB nodes have been closed.
 exit
 
+:: todo shardkey tonen tonen, of shard werken en distributie
