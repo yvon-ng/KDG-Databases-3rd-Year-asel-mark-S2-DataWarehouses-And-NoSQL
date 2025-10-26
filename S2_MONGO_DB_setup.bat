@@ -39,7 +39,7 @@ start "Mongos Router" mongos --configdb configReplSet/localhost:27019 --port 270
 timeout /t 30
 
 :: Connect to Mongos and Add Shards
-mongosh --port 27017 --eval "sh.addShard('shard1ReplSet/localhost:27101,localhost:27102'); sh.addShard('shard2ReplSet/localhost:27201,localhost:27202'); sh.addShard('shard3ReplSet/localhost:27301,localhost:27302'); sh.enableSharding('CatchEm'); sh.shardCollection('CatchEm.Treasures', {'city.city_id': 1, 'id': 1})"
+mongosh --port 27017 --eval "sh.addShard('shard1ReplSet/localhost:27101,localhost:27102'); sh.addShard('shard2ReplSet/localhost:27201,localhost:27202'); sh.addShard('shard3ReplSet/localhost:27301,localhost:27302'); sh.enableSharding('CatchEm'); sh.shardCollection('CatchEm.Treasures', {'city.city_name': 1, 'id': 1})"
 
 echo ==================================================
 echo MongoDB 3-Shard Cluster Setup And Import Complete
