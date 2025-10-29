@@ -36,3 +36,4 @@
 ## Extra analyse vragen S2
 
 ## vragen
+struct voor nested voor mongo db?
