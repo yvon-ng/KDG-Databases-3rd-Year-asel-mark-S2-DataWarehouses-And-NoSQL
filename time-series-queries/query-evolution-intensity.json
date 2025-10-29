@@ -1,0 +1,23 @@
+{
+  "size": 0,
+  "query": {
+    "bool": {
+      "must": [
+        { "term": { "quest_id": 3 } },
+        { "term": { "measurement_type": "HARTSLAG" } }
+      ]
+    }
+  },
+  "aggs": {
+    "over_time": {
+      "date_histogram": {
+        "field": "@timestamp",
+        "fixed_interval": "1m"
+      },
+      "aggs": {
+        "avg_value": { "avg": { "field": "value" } }
+      }
+    }
+  }
+}
+

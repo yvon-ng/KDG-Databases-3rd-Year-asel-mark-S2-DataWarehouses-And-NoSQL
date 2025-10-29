@@ -1,0 +1,19 @@
+{
+  "size": 0,
+  "query": {
+    "term": { "measurement_type": "HARTSLAG" }
+  },
+  "aggs": {
+    "per_quest": {
+      "terms": { "field": "quest_id" },
+      "aggs": {
+        "per_stage": {
+          "terms": { "field": "stage_id" },
+          "aggs": {
+            "avg_heart_rate": { "avg": { "field": "value" } }
+          }
+        }
+      }
+    }
+  }
+}
