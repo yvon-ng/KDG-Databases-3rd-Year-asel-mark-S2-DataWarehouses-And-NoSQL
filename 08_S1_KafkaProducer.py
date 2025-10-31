@@ -12,9 +12,9 @@ measurement_types = ['HARTSLAG', 'ZWEETNIVEAU', 'GELUID']
 speed_ms = 500
 
 def random_location():
-    x = round(random.uniform(0, 100), 2)
-    y = round(random.uniform(0, 100), 2)
-    return {"x": x, "y": y}
+    lon = round(random.uniform(0, 100), 2)
+    lat = round(random.uniform(0, 100), 2)
+    return {"lat": lat, "lon": lon}
 
 
 class Event:

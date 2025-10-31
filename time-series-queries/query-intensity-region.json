@@ -1,22 +1,15 @@
 {
   "size": 0,
-  "query": {
-    "term": { "measurement_type": "HARTSLAG" }
-  },
   "aggs": {
-    "x_grid": {
-      "histogram": {
-        "field": "location.x",
-        "interval": 10
+    "quests_per_tile": {
+      "geotile_grid": {
+        "field": "location",
+        "precision": 6   
       },
       "aggs": {
-        "y_grid": {
-          "histogram": {
-            "field": "location.y",
-            "interval": 10
-          },
-          "aggs": {
-            "avg_intensity": { "avg": { "field": "value" } }
+        "avg_value": {
+          "avg": {
+            "field": "value"
           }
         }
       }

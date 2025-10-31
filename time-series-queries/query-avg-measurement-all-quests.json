@@ -1,0 +1,17 @@
+{
+  "size": 0,
+  "aggs": {
+    "per_measurement_type": {
+      "terms": {
+        "field": "measurement_type"
+      },
+      "aggs": {
+        "average_value": {
+          "avg": {
+            "field": "value"
+          }
+        }
+      }
+    }
+  }
+}
