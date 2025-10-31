@@ -27,7 +27,6 @@ class Event:
         self.value = value
 
 
-# Functie om een event te genereren
 def generate_event():
     quest_id = random.randint(1, 10)
     stage_id = random.randint(1, 5)
@@ -35,25 +34,22 @@ def generate_event():
     location = random_location()
     measurement_type = random.choice(measurement_types)
 
-    # Meetwaarde afhankelijk van type
     if measurement_type == 'HARTSLAG':
-        value = int(random.gauss(80, 10))  # gemiddelde hartslag 80 bpm
+        value = int(random.gauss(80, 10))
     elif measurement_type == 'ZWEETNIVEAU':
-        value = round(random.uniform(0, 1), 2)  # 0.0 - 1.0
-    else:  # GELUID
-        value = round(random.gauss(50, 10), 1)  # decibel
+        value = round(random.uniform(0, 1), 2)
+    else:
+        value = round(random.gauss(50, 10), 1)
 
     return Event(quest_id, stage_id, timestamp, location, measurement_type, value)
 
 
-# KafkaProducer aanmaken
 producer = KafkaProducer(
     bootstrap_servers=broker_address,
     key_serializer=str.encode,
     value_serializer=lambda x: json.dumps(x).encode('utf-8')
 )
 
-# Oneindige loop om events te genereren
 while True:
     event = generate_event()
     producer.send(topic, key=str(event.quest_id), value=event.__dict__)
