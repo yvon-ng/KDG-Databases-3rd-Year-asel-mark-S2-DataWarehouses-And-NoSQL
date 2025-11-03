@@ -38,8 +38,20 @@ start "Mongos Router" mongos --configdb configReplSet/localhost:27019 --port 270
 
 timeout /t 30
 
+:: Set smaller chunk size (8 MB) via mongos
+mongosh --port 27017 --eval "use config; db.settings.update({ _id: 'chunksize' }, { $set: { value: 2 } }, { upsert: true }); print('Chunk size set to 8 MB');"
+
+
 :: Connect to Mongos and Add Shards
 mongosh --port 27017 --eval "sh.addShard('shard1ReplSet/localhost:27101,localhost:27102'); sh.addShard('shard2ReplSet/localhost:27201,localhost:27202'); sh.addShard('shard3ReplSet/localhost:27301,localhost:27302'); sh.enableSharding('CatchEm'); sh.shardCollection('CatchEm.Treasures', {'city.city_name': 1, 'id': 1})"
+
+
+:: Pre-split chunks
+mongosh --port 27017 --eval "sh.splitAt('CatchEm.Treasures', {'city.city_name':'A','id':0}); sh.splitAt('CatchEm.Treasures', {'city.city_name':'D','id':0}); sh.splitAt('CatchEm.Treasures', {'city.city_name':'H','id':0}); sh.splitAt('CatchEm.Treasures', {'city.city_name':'M','id':0}); sh.splitAt('CatchEm.Treasures', {'city.city_name':'S','id':0}); print('Chunks pre-split');"
+
+:: Show shard and chunk distribution
+mongosh --port 27017 --eval "db.Treasures.getShardDistribution(); print('Shard distribution displayed');"
+
 
 echo ==================================================
 echo MongoDB 3-Shard Cluster Setup And Import Complete
@@ -84,4 +96,5 @@ taskkill /FI "WINDOWTITLE eq Mongos Router*" /F >nul 2>&1
 echo All MongoDB nodes have been closed.
 exit
 
-:: todo shardkey tonen tonen, of shard werken en distributie
+:: sh.status()
+:: db.Treasures.getShardDistribution()
